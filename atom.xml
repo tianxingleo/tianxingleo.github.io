@@ -11,7 +11,22 @@
   <rights>All rights reserved 2026, Tianxingleo</rights>
   <subtitle>天马行空（tianxingleo）的个人博客，记录学习笔记、项目实践与生活随笔，涵盖 3D 重建、计算机视觉、编程算法与日常折腾。</subtitle>
   <title>Tianxingleo的Blog</title>
-  <updated>2026-10-16T12:30:00.000Z</updated>
+  <updated>2026-11-04T07:00:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Tianxingleo</name>
+    </author>
+    <category term="学习" scheme="https://tianxingleo.top/categories/%E5%AD%A6%E4%B9%A0/"/>
+    <category term="AI" scheme="https://tianxingleo.top/tags/AI/"/>
+    <category term="tic" scheme="https://tianxingleo.top/tags/tic/"/>
+    <category term="软创赛" scheme="https://tianxingleo.top/tags/%E8%BD%AF%E5%88%9B%E8%B5%9B/"/>
+    <id>https://tianxingleo.top/posts/b357f6be4096/</id>
+    <link href="https://tianxingleo.top/posts/b357f6be4096/"/>
+    <published>2026-11-04T07:00:00.000Z</published>
+    <summary>第二十届全国大学生软件创新大赛：跟去年比有哪几个变化，以及四大赛题方向拆解。</summary>
+    <title>第二十届软创大赛题目解析</title>
+    <updated>2026-11-04T07:00:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Tianxingleo</name>
@@ -312,22 +327,5 @@
     <summary>在神经隐式表示（Neural Implicit Representation）的管线中，网络训练完成仅仅是完成了“几何定义”。为了将数学上的 $f(x)=0$ 转化为工业界通用的 OBJ 或 STL 格式，我们需要解决 等值面提取 (Isosurface Extraction) 问题。这一过程连接了…</summary>
     <title>从神经隐式表示到显式网格中等值面提取问题</title>
     <updated>2025-12-27T15:48:50.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Tianxingleo</name>
-    </author>
-    <category term="学习" scheme="https://tianxingleo.top/categories/%E5%AD%A6%E4%B9%A0/"/>
-    <category term="SDFoam" scheme="https://tianxingleo.top/tags/SDFoam/"/>
-    <category term="三维重建" scheme="https://tianxingleo.top/tags/%E4%B8%89%E7%BB%B4%E9%87%8D%E5%BB%BA/"/>
-    <category term="CV" scheme="https://tianxingleo.top/tags/CV/"/>
-    <category term="CG" scheme="https://tianxingleo.top/tags/CG/"/>
-    <category term="SDF" scheme="https://tianxingleo.top/tags/SDF/"/>
-    <id>https://tianxingleo.top/posts/3ec4015190a2/</id>
-    <link href="https://tianxingleo.top/posts/3ec4015190a2/"/>
-    <published>2025-12-27T14:15:16.000Z</published>
-    <summary>在计算机视觉与图形学的交叉领域，三维重建（3D Reconstruction） 已从离散的显式表达（Explicit Representation，如点云、网格）向连续的神经隐式表达（Neural Implicit Representation） 演进。这一范式转移的核心在于利用神经网络作为连续函数…</summary>
-    <title>神经隐式几何与可微渲染中的的底层数学原理与计算管线：从场论基础到物理约束</title>
-    <updated>2025-12-27T14:15:16.000Z</updated>
   </entry>
 </feed>
