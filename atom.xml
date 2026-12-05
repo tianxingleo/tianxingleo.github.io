@@ -11,7 +11,24 @@
   <rights>All rights reserved 2026, Tianxingleo</rights>
   <subtitle>天马行空（tianxingleo）的个人博客，记录学习笔记、项目实践与生活随笔，涵盖 3D 重建、计算机视觉、编程算法与日常折腾。</subtitle>
   <title>Tianxingleo的Blog</title>
-  <updated>2026-11-04T07:00:00.000Z</updated>
+  <updated>2026-12-05T11:30:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Tianxingleo</name>
+    </author>
+    <category term="项目" scheme="https://tianxingleo.top/categories/%E9%A1%B9%E7%9B%AE/"/>
+    <category term="VPS" scheme="https://tianxingleo.top/tags/VPS/"/>
+    <category term="easytier" scheme="https://tianxingleo.top/tags/easytier/"/>
+    <category term="sunshine" scheme="https://tianxingleo.top/tags/sunshine/"/>
+    <category term="moonlight" scheme="https://tianxingleo.top/tags/moonlight/"/>
+    <category term="远程桌面" scheme="https://tianxingleo.top/tags/%E8%BF%9C%E7%A8%8B%E6%A1%8C%E9%9D%A2/"/>
+    <id>https://tianxingleo.top/posts/easytier-sunshine-moonlight-remote-desktop/</id>
+    <link href="https://tianxingleo.top/posts/easytier-sunshine-moonlight-remote-desktop/"/>
+    <published>2026-12-05T11:30:00.000Z</published>
+    <summary>UU远程收费后，用EasyTier+P2P组网+Sunshine串流，给鸿蒙平板和GPU服务器搭一套免费低延迟远控。</summary>
+    <title>当UU远程收费之后：我用EasyTier+Sunshine+Moonlight给宿舍/工位电脑、鸿蒙平板和GPU服务器搭建了一套免费跨网远控</title>
+    <updated>2026-12-05T11:30:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Tianxingleo</name>
@@ -147,9 +164,9 @@
       <name>Tianxingleo</name>
     </author>
     <category term="项目" scheme="https://tianxingleo.top/categories/%E9%A1%B9%E7%9B%AE/"/>
+    <category term="VPS" scheme="https://tianxingleo.top/tags/VPS/"/>
     <category term="nuxt" scheme="https://tianxingleo.top/tags/nuxt/"/>
     <category term="supabase" scheme="https://tianxingleo.top/tags/supabase/"/>
-    <category term="VPS" scheme="https://tianxingleo.top/tags/VPS/"/>
     <id>https://tianxingleo.top/posts/88143c5a2f82/</id>
     <link href="https://tianxingleo.top/posts/88143c5a2f82/"/>
     <published>2026-02-10T08:01:34.000Z</published>
@@ -211,9 +228,9 @@
       <name>Tianxingleo</name>
     </author>
     <category term="项目" scheme="https://tianxingleo.top/categories/%E9%A1%B9%E7%9B%AE/"/>
-    <category term="VPS" scheme="https://tianxingleo.top/tags/VPS/"/>
     <category term="ssh" scheme="https://tianxingleo.top/tags/ssh/"/>
     <category term="vscode" scheme="https://tianxingleo.top/tags/vscode/"/>
+    <category term="VPS" scheme="https://tianxingleo.top/tags/VPS/"/>
     <category term="frp" scheme="https://tianxingleo.top/tags/frp/"/>
     <id>https://tianxingleo.top/posts/87c4bf718838/</id>
     <link href="https://tianxingleo.top/posts/87c4bf718838/"/>
@@ -310,22 +327,5 @@
     <summary>SDFoam 是一种新型的 3D 重建与神经渲染框架，它创造性地将显式的 Voronoi（沃罗诺伊）几何结构与隐式的 SDF（符号距离场） 结合在一起，旨在同时实现高质量的几何重建和高效的视图合成。</summary>
     <title>CV最新论文精读笔记——SDFoam: Signed-Distance Foam for explicit surface reconstruction[Submitted on 18 Dec 2025]</title>
     <updated>2025-12-27T16:09:14.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Tianxingleo</name>
-    </author>
-    <category term="学习" scheme="https://tianxingleo.top/categories/%E5%AD%A6%E4%B9%A0/"/>
-    <category term="SDFoam" scheme="https://tianxingleo.top/tags/SDFoam/"/>
-    <category term="三维重建" scheme="https://tianxingleo.top/tags/%E4%B8%89%E7%BB%B4%E9%87%8D%E5%BB%BA/"/>
-    <category term="CV" scheme="https://tianxingleo.top/tags/CV/"/>
-    <category term="CG" scheme="https://tianxingleo.top/tags/CG/"/>
-    <category term="mesh" scheme="https://tianxingleo.top/tags/mesh/"/>
-    <id>https://tianxingleo.top/posts/81bb78a3aa3e/</id>
-    <link href="https://tianxingleo.top/posts/81bb78a3aa3e/"/>
-    <published>2025-12-27T15:48:50.000Z</published>
-    <summary>在神经隐式表示（Neural Implicit Representation）的管线中，网络训练完成仅仅是完成了“几何定义”。为了将数学上的 $f(x)=0$ 转化为工业界通用的 OBJ 或 STL 格式，我们需要解决 等值面提取 (Isosurface Extraction) 问题。这一过程连接了…</summary>
-    <title>从神经隐式表示到显式网格中等值面提取问题</title>
-    <updated>2025-12-27T15:48:50.000Z</updated>
   </entry>
 </feed>
