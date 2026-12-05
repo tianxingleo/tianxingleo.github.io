@@ -34,8 +34,8 @@
       <name>Tianxingleo</name>
     </author>
     <category term="学习" scheme="https://tianxingleo.top/categories/%E5%AD%A6%E4%B9%A0/"/>
-    <category term="tic" scheme="https://tianxingleo.top/tags/tic/"/>
     <category term="AI" scheme="https://tianxingleo.top/tags/AI/"/>
+    <category term="tic" scheme="https://tianxingleo.top/tags/tic/"/>
     <category term="软创赛" scheme="https://tianxingleo.top/tags/%E8%BD%AF%E5%88%9B%E8%B5%9B/"/>
     <id>https://tianxingleo.top/posts/b357f6be4096/</id>
     <link href="https://tianxingleo.top/posts/b357f6be4096/"/>
@@ -130,8 +130,8 @@
     </author>
     <category term="学习" scheme="https://tianxingleo.top/categories/%E5%AD%A6%E4%B9%A0/"/>
     <category term="3DGS" scheme="https://tianxingleo.top/tags/3DGS/"/>
-    <category term="CV" scheme="https://tianxingleo.top/tags/CV/"/>
     <category term="CG" scheme="https://tianxingleo.top/tags/CG/"/>
+    <category term="CV" scheme="https://tianxingleo.top/tags/CV/"/>
     <category term="SDF" scheme="https://tianxingleo.top/tags/SDF/"/>
     <category term="Depth Anything 3" scheme="https://tianxingleo.top/tags/Depth-Anything-3/"/>
     <id>https://tianxingleo.top/posts/85effadda5b8/</id>
@@ -147,8 +147,8 @@
     </author>
     <category term="学习" scheme="https://tianxingleo.top/categories/%E5%AD%A6%E4%B9%A0/"/>
     <category term="3DGS" scheme="https://tianxingleo.top/tags/3DGS/"/>
-    <category term="CV" scheme="https://tianxingleo.top/tags/CV/"/>
     <category term="CG" scheme="https://tianxingleo.top/tags/CG/"/>
+    <category term="CV" scheme="https://tianxingleo.top/tags/CV/"/>
     <category term="SDF" scheme="https://tianxingleo.top/tags/SDF/"/>
     <category term="GIS" scheme="https://tianxingleo.top/tags/GIS/"/>
     <category term="LiDAR" scheme="https://tianxingleo.top/tags/LiDAR/"/>
@@ -164,9 +164,9 @@
       <name>Tianxingleo</name>
     </author>
     <category term="项目" scheme="https://tianxingleo.top/categories/%E9%A1%B9%E7%9B%AE/"/>
-    <category term="VPS" scheme="https://tianxingleo.top/tags/VPS/"/>
     <category term="nuxt" scheme="https://tianxingleo.top/tags/nuxt/"/>
     <category term="supabase" scheme="https://tianxingleo.top/tags/supabase/"/>
+    <category term="VPS" scheme="https://tianxingleo.top/tags/VPS/"/>
     <id>https://tianxingleo.top/posts/88143c5a2f82/</id>
     <link href="https://tianxingleo.top/posts/88143c5a2f82/"/>
     <published>2026-02-10T08:01:34.000Z</published>
@@ -179,9 +179,9 @@
       <name>Tianxingleo</name>
     </author>
     <category term="学习" scheme="https://tianxingleo.top/categories/%E5%AD%A6%E4%B9%A0/"/>
-    <category term="CG" scheme="https://tianxingleo.top/tags/CG/"/>
     <category term="GAMES101" scheme="https://tianxingleo.top/tags/GAMES101/"/>
     <category term="GAMES" scheme="https://tianxingleo.top/tags/GAMES/"/>
+    <category term="CG" scheme="https://tianxingleo.top/tags/CG/"/>
     <id>https://tianxingleo.top/posts/c66e8d2525fe/</id>
     <link href="https://tianxingleo.top/posts/c66e8d2525fe/"/>
     <published>2026-02-02T11:11:55.000Z</published>
@@ -228,9 +228,9 @@
       <name>Tianxingleo</name>
     </author>
     <category term="项目" scheme="https://tianxingleo.top/categories/%E9%A1%B9%E7%9B%AE/"/>
+    <category term="VPS" scheme="https://tianxingleo.top/tags/VPS/"/>
     <category term="ssh" scheme="https://tianxingleo.top/tags/ssh/"/>
     <category term="vscode" scheme="https://tianxingleo.top/tags/vscode/"/>
-    <category term="VPS" scheme="https://tianxingleo.top/tags/VPS/"/>
     <category term="frp" scheme="https://tianxingleo.top/tags/frp/"/>
     <id>https://tianxingleo.top/posts/87c4bf718838/</id>
     <link href="https://tianxingleo.top/posts/87c4bf718838/"/>
@@ -317,10 +317,10 @@
       <name>Tianxingleo</name>
     </author>
     <category term="学习" scheme="https://tianxingleo.top/categories/%E5%AD%A6%E4%B9%A0/"/>
+    <category term="CG" scheme="https://tianxingleo.top/tags/CG/"/>
     <category term="SDFoam" scheme="https://tianxingleo.top/tags/SDFoam/"/>
     <category term="三维重建" scheme="https://tianxingleo.top/tags/%E4%B8%89%E7%BB%B4%E9%87%8D%E5%BB%BA/"/>
     <category term="CV" scheme="https://tianxingleo.top/tags/CV/"/>
-    <category term="CG" scheme="https://tianxingleo.top/tags/CG/"/>
     <id>https://tianxingleo.top/posts/9349a1cc3ded/</id>
     <link href="https://tianxingleo.top/posts/9349a1cc3ded/"/>
     <published>2025-12-27T16:09:14.000Z</published>
